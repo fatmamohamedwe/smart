@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="cameras.html">Cameras</a>
+<a href="alerts.html">Alerts</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="patients.html">Patients</a>
+<a href="login.html">Login</a>
+</nav>
+
+<h1>⚙️ Dashboard</h1>
+
+<button onclick="triggerAlert('FIRE')">🔥 Simulate Fire</button>
+<button onclick="triggerAlert('INTRUDER')">🚨 Simulate Intruder</button>
+<button onclick="triggerAlert('MEDICAL')">🚑 Simulate Medical Emergency</button>
+<button onclick="resetStatus()">✅ Reset</button>
+<button onclick="logout()">🚪 Logout</button>
+<script src="script.js"></script>
+</body>
+</html>

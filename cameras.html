@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cameras</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="cameras.html">Cameras</a>
+<a href="alerts.html">Alerts</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="patients.html">Patients</a>
+<a href="login.html">Login</a>
+</nav>
+
+<h1>📷 Cameras</h1>
+
+<div class="grid">
+<video src="https://www.w3schools.com/html/mov_bbb.mp4" controls></video>
+<video src="https://www.w3schools.com/html/movie.mp4" controls></video>
+<video src="https://www.w3schools.com/html/mov_bbb.mp4" controls></video>
+<video src="https://www.w3schools.com/html/movie.mp4" controls></video>
+</div>
+
+<h2>Live Webcam</h2>
+<video id="webcam" autoplay muted></video>
+<button onclick="startWebcam()">Start Webcam</button>
+<button onclick="stopWebcam()">Stop Webcam</button>
+
+<button onclick="detectDanger()">🔍 Detect Danger</button>
+<script src="script.js"></script>
+</body>
+</html>

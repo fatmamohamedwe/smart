@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Patients</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="cameras.html">Cameras</a>
+<a href="alerts.html">Alerts</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="patients.html">Patients</a>
+<a href="login.html">Login</a>
+</nav>
+
+<h1>🩺 Patients Monitoring</h1>
+
+<div class="grid">
+<div class="patient-card">
+<h3>Patient 1</h3>
+<p>Status: Stable</p>
+<p>Heart Rate: 72 bpm</p>
+<p>Blood Pressure: 120/80</p>
+<button onclick="checkPatient(1)">Check Vital Signs</button>
+</div>
+<div class="patient-card">
+<h3>Patient 2</h3>
+<p>Status: Critical</p>
+<p>Heart Rate: 110 bpm</p>
+<p>Blood Pressure: 140/90</p>
+<button onclick="checkPatient(2)">Check Vital Signs</button>
+</div>
+<div class="patient-card">
+<h3>Patient 3</h3>
+<p>Status: Stable</p>
+<p>Heart Rate: 68 bpm</p>
+<p>Blood Pressure: 118/78</p>
+<button onclick="checkPatient(3)">Check Vital Signs</button>
+</div>
+<div class="patient-card">
+<h3>Patient 4</h3>
+<p>Status: Monitoring</p>
+<p>Heart Rate: 85 bpm</p>
+<p>Blood Pressure: 125/85</p>
+<button onclick="checkPatient(4)">Check Vital Signs</button>
+</div>
+</div>
+
+<section class="patient-details">
+<h2>Patient Details</h2>
+<p>Select a patient to view more information.</p>
+<div id="patientInfo"></div>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
